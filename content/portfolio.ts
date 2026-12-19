@@ -109,6 +109,18 @@ export const judging: Engagement[] = [
     name: "AWS Builder Weekend Challenge: Map It 2026",
     links: [{ label: "AWS Builder participants", url: "https://builder.aws.com/build/hackathons/e7a301ea-4d84-3b9e-95be-7340a70f7781/weekend-challenge-map-it?tab=participants" }],
   },
+  {
+    name: "AWS Builder Weekend Challenge: No Pipeline, No Problem",
+    links: [{ label: "AWS Builder event", url: "https://builder.aws.com/build/hackathons/65918542-15dd-3a71-95ac-76af95da8774/weekend-challenge-no-pipeline-no-problem" }],
+  },
+  {
+    name: "AWS Builder Agents, your rules: Bedrock Managed Agents build",
+    links: [{ label: "AWS Builder event", url: "https://builder.aws.com/build/hackathons/61c39fba-1383-37e7-bd5c-3f9d889d89fc/agents-your-rules-bedrock-managed-agents-build" }],
+  },
+  {
+    name: "AWS Builder Amplify Your Ideas",
+    links: [{ label: "AWS Builder event", url: "https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae/amplify-your-ideas" }],
+  },
 ];
 
 export const mentoring: Engagement[] = [
